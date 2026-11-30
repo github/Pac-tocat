@@ -21,3 +21,6 @@ The game can now be accessed at *__http://127.0.0.1:8080/index__*
 This project also utilizes *__[Husky](https://github.com/typicode/husky)__* to enforce best coding practices. The current thresholds are 0 linting errors upon commits (following Airbnb's standard), and 100% unit test code coverage upon pushes.
 
 Feel free to submit PRs and/or report any issues you find! 😃
+And More :
+Use the  [DnD 5e HP Calculator](https://wallalphacoder.com/dnd-5e-hp-calculator/) on Wallalphacoder. Enter the inputs in your browser, read the result immediately, and review the method on the page. Free.
+
